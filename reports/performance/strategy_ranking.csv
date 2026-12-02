@@ -1,0 +1,14 @@
+Strategy,Avg Sharpe rank,Avg return %,Avg Sharpe,Avg max drawdown %,Avg trades
+Bollinger Reversion,2.4,14.82,1.2,-7.18,4.2
+Momentum,4.5,16.19,1.13,-11.11,5.2
+Buy & Hold,4.8,21.77,0.71,-20.89,1.0
+Combined (ML + Trend + RSI),6.4,6.51,0.48,-7.25,6.2
+MA Crossover,6.4,6.92,0.56,-9.5,2.6
+EMA Crossover,6.6,10.47,0.43,-13.51,3.8
+MA Crossover + Vol Filter,6.8,5.72,0.47,-8.09,2.4
+ML Strategy,7.0,5.62,0.37,-16.46,10.6
+ML (Vol-Sized),8.4,0.49,0.16,-11.44,10.6
+MACD Crossover,8.6,-0.19,-0.01,-16.37,9.4
+Stochastic,8.8,-1.27,-0.05,-15.58,3.8
+RSI Strategy,9.2,-2.65,-0.19,-14.7,2.6
+Donchian Breakout,9.4,-2.09,-0.11,-15.5,4.6

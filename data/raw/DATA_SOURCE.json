@@ -1,0 +1,13 @@
+{
+  "source": "yfinance",
+  "tickers": [
+    "AAPL",
+    "TSLA",
+    "RELIANCE.NS",
+    "TCS.NS",
+    "BTC-USD"
+  ],
+  "start": "2022-01-01",
+  "end": "2026-01-01",
+  "created": "2026-11-19T11:17:17"
+}

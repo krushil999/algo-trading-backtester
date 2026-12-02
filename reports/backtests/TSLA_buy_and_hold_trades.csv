@@ -1,0 +1,2 @@
+entry_date,entry_price,exit_date,exit_price,size,pnl_gross,commission,pnl_net,return_pct,exit_reason,bars_held
+2025-03-31,249.434652557373,2025-12-30,454.4299926757813,360,73798.32244262699,89.79647492065426,73708.52596770633,82.18398607276785,open at end,189

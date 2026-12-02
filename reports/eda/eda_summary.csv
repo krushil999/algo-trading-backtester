@@ -1,0 +1,6 @@
+Ticker,Rows,Buy share %,Mean daily return %,Daily volatility %,Redundant feature pairs
+AAPL,953,53.6,0.078,1.79,11
+TSLA,953,51.4,0.135,3.88,12
+RELIANCE.NS,937,51.2,0.043,1.35,13
+TCS.NS,937,47.7,-0.004,1.29,12
+BTC-USD,1411,49.6,0.092,2.68,9

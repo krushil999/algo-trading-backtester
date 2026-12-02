@@ -1,0 +1,40 @@
+[
+  {
+    "name": "bb",
+    "buy": [
+      {
+        "left": "rsi",
+        "op": "crosses above",
+        "right": 30.0
+      }
+    ],
+    "buy_mode": "any",
+    "sell": [
+      {
+        "left": "rsi",
+        "op": "crosses above",
+        "right": 70.0
+      }
+    ],
+    "sell_mode": "all"
+  },
+  {
+    "name": "xyz",
+    "buy": [
+      {
+        "left": "rsi",
+        "op": "crosses above",
+        "right": 30.0
+      }
+    ],
+    "buy_mode": "any",
+    "sell": [
+      {
+        "left": "rsi",
+        "op": "crosses above",
+        "right": 70.0
+      }
+    ],
+    "sell_mode": "all"
+  }
+]

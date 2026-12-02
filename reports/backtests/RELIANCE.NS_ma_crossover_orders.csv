@@ -1,0 +1,4 @@
+Date,side,reason,status,price,size,value,commission
+2025-04-03,BUY,signal,Completed,1233.666573852539,75,92524.99303894042,92.52499303894042
+2025-04-08,SELL,stop_loss,Completed,1171.414,75,87856.05,87.85605
+2025-10-24,BUY,signal,Completed,1450.725,62,89944.95,89.94494999999999
