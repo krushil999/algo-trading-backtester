@@ -34,21 +34,21 @@ streamlit run dashboard/app.py          # opens http://localhost:8501
 
 ## 3 · The notebooks
 
-| Notebook | Phase | Owner | What it does |
-|---|---|---|---|
-| `00_config` | 1–2 | all | **Every setting** (tickers, dates, windows, thresholds, costs) + environment check |
-| `01_data_collection` | 3 | Vraj | Daily OHLCV from Yahoo Finance for AAPL, TSLA, RELIANCE.NS, TCS.NS, BTC-USD (2022–2025) |
-| `02_preprocessing` | 4 | Vraj | Dates, numeric types, duplicates, missing values, invalid bars, with a report of what was removed |
-| `03_feature_engineering` | 5 | Krushil | 8 indicator families written as pandas formulas, cross-checked against the `ta` library; scale-free ML features; target |
-| `04_eda` | 6 | Krushil | Correlation matrix, class balance, distributions, price & volume, feature–target correlation |
-| `05_model_training` | 7 | Krushil | LR / RF / Extra Trees / XGBoost / CatBoost / soft-voting ensemble; chronological 80/20 split; 5-fold TimeSeriesSplit CV; confusion matrix; feature importance |
-| `06_signal_generation` | 8 | Fenil | P(up) → Buy / Sell / Hold with confidence; threshold sensitivity |
-| `07_strategy_development` | 9 | Fenil | Buy & Hold, MA Crossover, RSI, ML, MACD, Bollinger Reversion, Donchian Breakout, Momentum, Stochastic, EMA Crossover, Combined (ML + Trend + RSI), MA Crossover + Vol Filter, ML (Vol-Sized) on one common interface; rule-builder custom strategies; signal charts |
-| `08_backtesting` | 10 | Shubham | Backtrader: brokerage, slippage, position sizing, stop-loss/take-profit, trade log; checked against a hand calculation; cost and risk-rule sensitivity |
-| `09_performance_evaluation` | 11 | Shubham | Return, CAGR, volatility, Sharpe, Sortino, max drawdown, Calmar, win rate, profit factor; vs Buy & Hold; ranking; QuantStats cross-check and HTML tear-sheets |
-| `10_visualisation` | 12 | Varun | Interactive Plotly charts (also used by the dashboard) + slide-ready PNG summaries |
-| `11_dashboard` | 13 | Varun | Checks the dashboard code, then launches/stops the Streamlit app |
-| `run_all` | — | — | Runs 01 → 10 in order and saves the outputs |
+| Notebook | What it does |
+|---|---|
+| `00_config` | **Every setting** (tickers, dates, windows, thresholds, costs) + environment check |
+| `01_data_collection` | Daily OHLCV from Yahoo Finance for AAPL, TSLA, RELIANCE.NS, TCS.NS, BTC-USD (2022–2025) |
+| `02_preprocessing` | Dates, numeric types, duplicates, missing values, invalid bars, with a report of what was removed |
+| `03_feature_engineering` | 8 indicator families written as pandas formulas, cross-checked against the `ta` library; scale-free ML features; target |
+| `04_eda` | Correlation matrix, class balance, distributions, price & volume, feature–target correlation |
+| `05_model_training` | LR / RF / Extra Trees / XGBoost / CatBoost / soft-voting ensemble; chronological 80/20 split; 5-fold TimeSeriesSplit CV; confusion matrix; feature importance |
+| `06_signal_generation` | P(up) → Buy / Sell / Hold with confidence; threshold sensitivity |
+| `07_strategy_development` | Buy & Hold, MA Crossover, RSI, ML, MACD, Bollinger Reversion, Donchian Breakout, Momentum, Stochastic, EMA Crossover, Combined (ML + Trend + RSI), MA Crossover + Vol Filter, ML (Vol-Sized) on one common interface; rule-builder custom strategies; signal charts |
+| `08_backtesting` | Backtrader: brokerage, slippage, position sizing, stop-loss/take-profit, trade log; checked against a hand calculation; cost and risk-rule sensitivity |
+| `09_performance_evaluation` | Return, CAGR, volatility, Sharpe, Sortino, max drawdown, Calmar, win rate, profit factor; vs Buy & Hold; ranking; QuantStats cross-check and HTML tear-sheets |
+| `10_visualisation` | Interactive Plotly charts (also used by the dashboard) + slide-ready PNG summaries |
+| `11_dashboard` | Checks the dashboard code, then launches/stops the Streamlit app |
+| `run_all` | Runs 01 → 10 in order and saves the outputs |
 
 **To change something:** edit the value in `00_config` (or the function in its notebook), then re-run from that phase onwards. Each notebook starts with `%run ./00_config.ipynb`, so settings are never duplicated.
 
